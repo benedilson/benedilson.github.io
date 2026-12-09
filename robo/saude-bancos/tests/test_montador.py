@@ -43,6 +43,12 @@ def test_indicadores_vem_do_conglomerado_prudencial():
     # Itaú Unibanco usa os números de C0080099
     assert i["60701190"]["serie"][-1]["b"] is not None
     assert i["60701190"]["cf"] == "C0010069"
+    assert i["60701190"]["pr"] == "C0080099"
+
+
+def test_instituicao_independente_tem_pr_nulo():
+    sem = [i for i in base()["instituicoes"] if i["pr"] is None]
+    assert sem, "a fixture deveria ter alguma instituição fora de conglomerado prudencial"
 
 
 def test_instituicao_inativa_fica_fora():

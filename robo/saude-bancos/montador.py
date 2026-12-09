@@ -92,6 +92,7 @@ def montar(cadastros: dict, valores: dict, gerado_em: str) -> dict:
             "n": c["NomeInstituicao"],
             "nb": normalizar(c["NomeInstituicao"]),
             "cf": c.get("CodConglomeradoFinanceiro"),
+            "pr": c.get("CodConglomeradoPrudencial"),
             "s": c.get("Sr"),
             "t": c.get("SegmentoTb") or "",
             "serie": serie,
