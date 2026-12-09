@@ -11,7 +11,7 @@ import coletor
 from conferencia import conferir
 from montador import montar
 
-MINIMO_PADRAO = 1300
+MINIMO_PADRAO = 1280  # ~90% das 1.424 de 2026-06
 
 
 def gerar(saida: Path, minimo: int, hoje: dt.date, api=coletor) -> int:
